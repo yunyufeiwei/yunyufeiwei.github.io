@@ -3,9 +3,9 @@ body {
     isolation: isolate;
     min-height: 100vh;
     background:
-        radial-gradient(ellipse at 14% 16%, rgba(84, 108, 140, 0.12), transparent 46%),
-        radial-gradient(ellipse at 88% 78%, rgba(64, 86, 116, 0.1), transparent 48%),
-        linear-gradient(115deg, #05060a, #08090f 55%, #0b0d12);
+        radial-gradient(ellipse at 14% 16%, rgba(96, 90, 168, 0.13), transparent 46%),
+        radial-gradient(ellipse at 88% 78%, rgba(74, 92, 172, 0.11), transparent 48%),
+        linear-gradient(115deg, #070811, #0b0a17 55%, #0e0c1c);
     background-attachment: fixed;
 }
 
@@ -17,10 +17,10 @@ body::before {
     opacity: 0.55;
     pointer-events: none;
     background-image:
-        linear-gradient(rgba(140, 162, 192, 0.15) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(140, 162, 192, 0.15) 1px, transparent 1px),
-        linear-gradient(rgba(132, 154, 184, 0.07) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(132, 154, 184, 0.07) 1px, transparent 1px);
+        linear-gradient(rgba(146, 142, 205, 0.13) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(146, 142, 205, 0.13) 1px, transparent 1px),
+        linear-gradient(rgba(138, 138, 198, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(138, 138, 198, 0.06) 1px, transparent 1px);
     background-size: 72px 72px, 72px 72px, 18px 18px, 18px 18px;
 }
 
@@ -30,7 +30,7 @@ body::before {
     min-height: 70px;
     padding: 10px max(24px, calc((100% - 1600px) / 2));
     border-bottom: 0;
-    background: rgba(6, 10, 16, 0.84);
+    background: rgba(10, 9, 20, 0.84);
 }
 
 .top-nav::after {
@@ -129,16 +129,16 @@ body::before {
 
 .card {
     padding: 7px;
-    border: 1px solid rgba(140, 162, 192, 0.22);
+    border: 1px solid rgba(142, 140, 196, 0.24);
     border-radius: 12px;
-    background: linear-gradient(145deg, rgba(24, 27, 34, 0.74), rgba(13, 15, 20, 0.86));
+    background: linear-gradient(145deg, rgba(27, 26, 46, 0.72), rgba(15, 14, 28, 0.86));
     cursor: default;
     transition: border-color 0.35s ease, background 0.35s ease, box-shadow 0.35s ease, transform 0.35s cubic-bezier(.22, .7, .25, 1);
 }
 
 .card:hover {
     border-color: rgba(125, 232, 235, 0.55);
-    background: linear-gradient(145deg, rgba(32, 37, 45, 0.84), rgba(18, 21, 27, 0.92));
+    background: linear-gradient(145deg, rgba(34, 32, 56, 0.84), rgba(20, 18, 36, 0.92));
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34), 0 0 22px rgba(49, 227, 228, 0.08);
     transform: scale(1.012);
 }
@@ -146,7 +146,7 @@ body::before {
 .card .image-container {
     aspect-ratio: 16 / 10;
     border-radius: 7px;
-    background: rgba(10, 12, 16, 0.6);
+    background: rgba(12, 11, 22, 0.6);
     cursor: zoom-in;
 }
 
@@ -173,16 +173,16 @@ body::before {
 .card-view {
     min-height: 30px;
     padding: 5px 12px;
-    border: 1px solid rgba(128, 157, 199, 0.28);
+    border: 1px solid rgba(142, 140, 196, 0.28);
     border-radius: 999px;
-    color: #aebbd0;
+    color: #b8b8d4;
     font: inherit;
     font-size: 11px;
     line-height: 1.2;
 }
 
 .card-type {
-    background: rgba(16, 19, 25, 0.7);
+    background: rgba(22, 20, 38, 0.7);
 }
 
 .card-view {
@@ -219,7 +219,7 @@ body::before {
     flex-direction: column;
     padding: clamp(20px, 4vw, 34px);
     border-left: 1px solid rgba(49, 227, 228, 0.28);
-    background: linear-gradient(150deg, #14161c, #0b0d12 72%);
+    background: linear-gradient(150deg, #1a1830, #0d0b1c 72%);
     box-shadow: -20px 0 60px rgba(0, 0, 0, 0.3);
     opacity: 0;
     pointer-events: none;
@@ -448,7 +448,7 @@ body.detail-open .detail-panel {
 .enlarged-image {
     max-width: 94vw;
     max-height: 92vh;
-    border: 1px solid rgba(128, 157, 199, 0.24);
+    border: 1px solid rgba(142, 140, 196, 0.24);
     border-radius: 8px;
     box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
 }

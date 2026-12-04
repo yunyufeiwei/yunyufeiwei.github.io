@@ -29,41 +29,8 @@ body > .sf-footer {
     backdrop-filter: blur(10px);
 }
 
-.sf-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    justify-self: start;
-    color: #eef4fb;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: .14em;
-    text-decoration: none;
-}
-
-.sf-avatar {
-    display: grid;
-    width: 28px;
-    height: 28px;
-    flex: 0 0 28px;
-    place-items: center;
-    padding: 2px;
-    border: 1px solid rgba(206, 228, 246, .55);
-    border-radius: 50%;
-    overflow: hidden;
-}
-
-.sf-avatar img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.sf-dot { color: #31e3e4; }
-
 .sf-motto {
+    grid-column: 2;
     justify-self: center;
     margin: 0;
     color: rgba(196, 212, 231, .6);
@@ -92,8 +59,6 @@ body > .sf-footer {
 
 @media (max-width: 640px) {
     .sf-bar { padding: 8px 18px 10px; }
-    .sf-brand { font-size: 12px; }
-    .sf-avatar { width: 26px; height: 26px; flex-basis: 26px; }
     .sf-motto { font-size: 10px; }
     .sf-copy { font-size: 10px; }
 }

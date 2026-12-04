@@ -15,7 +15,7 @@
     gap: 12px 20px;
     padding: 12px clamp(16px, 3vw, 32px);
     border-bottom: 1px solid rgba(140, 162, 192, .14);
-    background: rgba(6, 10, 16, .92);
+    background: rgba(10, 9, 20, .92);
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
 }
@@ -57,7 +57,7 @@
 .writer-btn-ghost {
     border: 1px solid rgba(140, 162, 192, .28);
     color: #c3cfdf;
-    background: rgba(255, 255, 255, .04);
+    background: rgba(150, 146, 205, .06);
 }
 
 .writer-btn-ghost:hover { border-color: rgba(49, 227, 228, .5); color: #7de8eb; }
@@ -100,9 +100,9 @@
 
 .writer-form {
     padding: clamp(18px, 3vw, 30px);
-    border: 1px solid rgba(140, 162, 192, .18);
+    border: 1px solid rgba(142, 140, 196, .2);
     border-radius: 18px;
-    background: rgba(18, 20, 26, .68);
+    background: rgba(24, 23, 42, .66);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
 }
@@ -180,7 +180,7 @@
     border: 1px solid rgba(140, 162, 192, .26);
     border-radius: 999px;
     color: #aab8ca;
-    background: rgba(255, 255, 255, .04);
+    background: rgba(150, 146, 205, .06);
     font: inherit;
     font-size: 11px;
     cursor: pointer;
@@ -191,9 +191,9 @@
 .writer-editor {
     margin-top: 8px;
     overflow: hidden;
-    border: 1px solid rgba(140, 162, 192, .2);
+    border: 1px solid rgba(142, 140, 196, .22);
     border-radius: 14px;
-    background: rgba(8, 10, 14, .52);
+    background: rgba(12, 11, 24, .55);
 }
 
 .writer-toolbar {
@@ -201,8 +201,8 @@
     flex-wrap: wrap;
     gap: 4px;
     padding: 8px;
-    border-bottom: 1px solid rgba(140, 162, 192, .14);
-    background: rgba(6, 10, 16, .72);
+    border-bottom: 1px solid rgba(142, 140, 196, .14);
+    background: rgba(10, 9, 20, .72);
 }
 
 .writer-toolbar button {

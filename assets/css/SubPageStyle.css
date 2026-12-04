@@ -1,6 +1,6 @@
 :root {
-    --hue-color: 250;
-    --bg-color: hsl(var(--hue-color), 28%, 12%);
+    --hue-color: 252;
+    --bg-color: hsl(var(--hue-color), 33%, 13%);
     --container-width: 1024px;
 }
 * {

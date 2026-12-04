@@ -34,8 +34,8 @@
 .meta-field input, .meta-field select {
     width: 100%;
     padding: 0.6rem 0.9rem;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(150, 146, 205, 0.07);
+    border: 1px solid rgba(142, 140, 196, 0.16);
     border-radius: 8px;
     color: #e3e3e3;
     font-size: 0.9rem;
@@ -53,8 +53,8 @@
 .meta-field textarea {
     width: 100%;
     padding: 0.6rem 0.9rem;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(150, 146, 205, 0.07);
+    border: 1px solid rgba(142, 140, 196, 0.16);
     border-radius: 8px;
     color: #e3e3e3;
     font-size: 0.9rem;
@@ -118,9 +118,9 @@ body {
     min-height: 100vh;
     padding: 0;
     background:
-        radial-gradient(ellipse at 10% 12%, rgba(84, 108, 140, .12), transparent 46%),
-        radial-gradient(ellipse at 88% 82%, rgba(64, 86, 116, .1), transparent 48%),
-        linear-gradient(125deg, #05060a, #08090f 52%, #0b0d12);
+        radial-gradient(ellipse at 10% 12%, rgba(96, 90, 168, .13), transparent 46%),
+        radial-gradient(ellipse at 88% 82%, rgba(74, 92, 172, .11), transparent 48%),
+        linear-gradient(125deg, #070811, #0b0a17 52%, #0e0c1c);
 }
 body::before {
     position: fixed;
@@ -130,10 +130,10 @@ body::before {
     pointer-events: none;
     opacity: .55;
     background-image:
-        linear-gradient(rgba(140, 162, 192, .15) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(140, 162, 192, .15) 1px, transparent 1px),
-        linear-gradient(rgba(132, 154, 184, .07) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(132, 154, 184, .07) 1px, transparent 1px);
+        linear-gradient(rgba(146, 142, 205, .13) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(146, 142, 205, .13) 1px, transparent 1px),
+        linear-gradient(rgba(138, 138, 198, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(138, 138, 198, .06) 1px, transparent 1px);
     background-size: 72px 72px, 72px 72px, 18px 18px, 18px 18px;
 }
 .editor-topbar {
@@ -141,7 +141,7 @@ body::before {
     z-index: 30;
     top: 0;
     width: 100%;
-    background: rgba(6, 10, 16, .9);
+    background: rgba(10, 9, 20, .9);
     backdrop-filter: blur(18px);
 }
 .editor-topbar::after {
@@ -197,9 +197,9 @@ body::before {
     border: 1px solid rgba(79, 203, 226, .28);
     border-radius: 16px;
     background:
-        radial-gradient(ellipse at 94% 74%, rgba(100, 42, 181, .14), transparent 42%),
-        rgba(14, 20, 43, .88);
-    box-shadow: inset 0 0 24px rgba(56, 105, 173, .06);
+        radial-gradient(ellipse at 94% 74%, rgba(100, 42, 181, .12), transparent 42%),
+        rgba(22, 20, 42, .86);
+    box-shadow: inset 0 0 24px rgba(80, 76, 160, .07);
     backdrop-filter: blur(10px);
 }
 .editor-meta {
@@ -222,9 +222,9 @@ body::before {
 .editor-meta .meta-field label { margin-bottom: 4px; font-size: 11px; }
 .editor-meta .meta-field input, .editor-meta .meta-field select, .editor-meta .meta-field textarea {
     padding: 8px 10px;
-    border-color: rgba(144, 155, 195, .22);
+    border-color: rgba(142, 140, 196, .2);
     border-radius: 8px;
-    background: rgba(6, 10, 16, .62);
+    background: rgba(12, 11, 24, .6);
     font-size: 12px;
 }
 .editor-meta .meta-field textarea { min-height: 44px; }
