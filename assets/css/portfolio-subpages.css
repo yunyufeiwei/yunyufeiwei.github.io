@@ -3,9 +3,9 @@ body {
     isolation: isolate;
     min-height: 100vh;
     background:
-        radial-gradient(ellipse at 18% 20%, rgba(20, 148, 171, 0.16), transparent 42%),
-        radial-gradient(ellipse at 88% 76%, rgba(100, 42, 181, 0.24), transparent 45%),
-        linear-gradient(115deg, #071323, #0a172c 55%, #10152e);
+        radial-gradient(ellipse at 14% 16%, rgba(84, 108, 140, 0.12), transparent 46%),
+        radial-gradient(ellipse at 88% 78%, rgba(64, 86, 116, 0.1), transparent 48%),
+        linear-gradient(115deg, #05060a, #08090f 55%, #0b0d12);
     background-attachment: fixed;
 }
 
@@ -14,13 +14,13 @@ body::before {
     z-index: -1;
     inset: 0;
     content: "";
-    opacity: 0.62;
+    opacity: 0.55;
     pointer-events: none;
     background-image:
-        linear-gradient(rgba(86, 129, 188, 0.1) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(86, 129, 188, 0.1) 1px, transparent 1px),
-        linear-gradient(rgba(86, 129, 188, 0.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(86, 129, 188, 0.045) 1px, transparent 1px);
+        linear-gradient(rgba(140, 162, 192, 0.15) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(140, 162, 192, 0.15) 1px, transparent 1px),
+        linear-gradient(rgba(132, 154, 184, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(132, 154, 184, 0.07) 1px, transparent 1px);
     background-size: 72px 72px, 72px 72px, 18px 18px, 18px 18px;
 }
 
@@ -30,7 +30,7 @@ body::before {
     min-height: 70px;
     padding: 10px max(24px, calc((100% - 1600px) / 2));
     border-bottom: 0;
-    background: rgba(7, 19, 35, 0.84);
+    background: rgba(6, 10, 16, 0.84);
 }
 
 .top-nav::after {
@@ -40,8 +40,8 @@ body::before {
     left: 0;
     height: 1px;
     content: "";
-    background: linear-gradient(90deg, #31e3e4 0%, #5681bc 48%, #a65aff 100%);
-    box-shadow: 0 0 6px rgba(91, 133, 224, 0.28);
+    background: linear-gradient(90deg, #31e3e4 0%, #7d93ad 48%, #31e3e4 100%);
+    box-shadow: 0 0 6px rgba(49, 227, 228, 0.2);
     pointer-events: none;
 }
 
@@ -78,15 +78,15 @@ body::before {
 .nav-link-btn:hover,
 .nav-link-btn:focus-visible {
     border-color: rgba(49, 227, 228, 0.75);
-    color: #071323;
-    background: #31e3e4;
+    color: #31e3e4;
+    background: rgba(49, 227, 228, 0.08);
     outline: none;
 }
 
 .nav-mark {
-    width: 34px;
-    height: 34px;
-    flex: 0 0 34px;
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
     border: 1px solid rgba(49, 227, 228, 0.75);
     transform: rotate(45deg) scale(0.74);
     box-shadow: 0 0 18px rgba(49, 227, 228, 0.18);
@@ -101,30 +101,17 @@ body::before {
 }
 
 .nav-brand-copy strong {
+    display: inline-block;
     color: #f2f5fb;
     font-size: clamp(18px, 2vw, 25px);
     letter-spacing: 0.04em;
     white-space: nowrap;
+    transition: color 0.2s ease;
 }
 
-.nav-divider {
-    width: 2px;
-    height: 34px;
-    flex: 0 0 2px;
-    align-self: center;
-    margin-inline: 2px;
-    background: linear-gradient(180deg, #a65aff, #5681bc 52%, #31e3e4);
-    box-shadow: 0 0 9px rgba(122, 105, 234, 0.45);
-    transform: translateY(6px);
-}
+.nav-brand:hover .nav-brand-copy strong { color: #31e3e4; }
 
-.nav-brand-copy span:last-child {
-    overflow: hidden;
-    color: #9baec8;
-    font-size: 13px;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
+
 
 .main-content {
     padding-top: 28px;
@@ -134,23 +121,32 @@ body::before {
     gap: 18px;
 }
 
+.nav-back {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
 .card {
     padding: 7px;
-    border: 1px solid rgba(128, 157, 199, 0.18);
+    border: 1px solid rgba(140, 162, 192, 0.22);
     border-radius: 12px;
-    background: linear-gradient(145deg, rgba(20, 38, 65, 0.7), rgba(12, 23, 43, 0.82));
+    background: linear-gradient(145deg, rgba(24, 27, 34, 0.74), rgba(13, 15, 20, 0.86));
     cursor: default;
+    transition: border-color 0.35s ease, background 0.35s ease, box-shadow 0.35s ease, transform 0.35s cubic-bezier(.22, .7, .25, 1);
 }
 
 .card:hover {
-    border-color: rgba(49, 227, 228, 0.42);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+    border-color: rgba(125, 232, 235, 0.55);
+    background: linear-gradient(145deg, rgba(32, 37, 45, 0.84), rgba(18, 21, 27, 0.92));
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34), 0 0 22px rgba(49, 227, 228, 0.08);
+    transform: scale(1.012);
 }
 
 .card .image-container {
     aspect-ratio: 16 / 10;
     border-radius: 7px;
-    background: rgba(7, 19, 35, 0.6);
+    background: rgba(10, 12, 16, 0.6);
     cursor: zoom-in;
 }
 
@@ -186,7 +182,7 @@ body::before {
 }
 
 .card-type {
-    background: rgba(12, 26, 47, 0.6);
+    background: rgba(16, 19, 25, 0.7);
 }
 
 .card-view {
@@ -223,9 +219,7 @@ body::before {
     flex-direction: column;
     padding: clamp(20px, 4vw, 34px);
     border-left: 1px solid rgba(49, 227, 228, 0.28);
-    background:
-        radial-gradient(ellipse at 95% 8%, rgba(100, 42, 181, 0.2), transparent 42%),
-        linear-gradient(150deg, #0d2039, #0a1429 72%);
+    background: linear-gradient(150deg, #14161c, #0b0d12 72%);
     box-shadow: -20px 0 60px rgba(0, 0, 0, 0.3);
     opacity: 0;
     pointer-events: none;
@@ -276,7 +270,7 @@ body.detail-open .detail-panel {
     aspect-ratio: 16 / 10;
     border: 1px solid rgba(128, 157, 199, 0.22);
     border-radius: 10px;
-    background: rgba(7, 19, 35, 0.7);
+    background: rgba(10, 12, 16, 0.7);
     object-fit: contain;
 }
 
@@ -393,7 +387,7 @@ body.detail-open .detail-panel {
     border: 1px solid rgba(128, 157, 199, 0.28);
     border-radius: 8px;
     color: #e0e7f2;
-    background: rgba(7, 19, 35, 0.7);
+    background: rgba(10, 12, 16, 0.7);
     font-family: inherit;
     font-size: 12px;
     line-height: 1.7;
@@ -467,21 +461,12 @@ body.detail-open .detail-panel {
     .nav-brand-copy {
         gap: 12px;
     }
-
-    .nav-brand-copy span:last-child {
-        font-size: 11px;
-    }
 }
 
 @media (max-width: 640px) {
     .nav-links {
         flex-wrap: nowrap;
         gap: 6px;
-    }
-
-    .nav-brand-copy span:last-child,
-    .nav-divider {
-        display: none;
     }
 
     .nav-link-btn {
@@ -527,4 +512,16 @@ body.detail-open .detail-panel {
     .nav-brand-copy strong {
         font-size: 18px;
     }
+}
+
+/* 返回主页图标：青色圆形 + 白色房子 */
+.nav-mark {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
+    border: 0;
+    border-radius: 50%;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%232c8b93'/%3E%3Crect x='24.5' y='6.5' width='4.5' height='9' rx='.6' fill='%23fff'/%3E%3Cpath d='M20 7.5 4.5 20.5h4.2V34h6.8v-7.6h9V34h6.8V20.5h4.2L20 7.5Z' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+    transform: none;
 }

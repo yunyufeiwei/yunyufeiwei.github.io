@@ -1,0 +1,19 @@
+{
+  "key": "art",
+  "label": "游戏美术",
+  "icon": "uil-palette",
+  "page": "assets/SubPage/GameArt/index.html",
+  "dir": "assets/SubPage/GameArt",
+  "description": "场景模型、关卡地编、材质与特效的制作经验，以及美术规范与流程沉淀。",
+  "filters": ["场景", "材质", "关卡"],
+  "externalUrl": "https://my.feishu.cn/wiki/Kq6Yw9rBvixhsKkXhEGcx4fInn0?fromScene=spaceOverview",
+  "articles": [
+    {
+      "title": "游戏美术知识库",
+      "summary": "飞书知识库中的游戏美术笔记合集：场景制作、材质表现、关卡设计与工作流程沉淀。",
+      "date": "持续更新",
+      "tags": ["场景", "材质", "关卡"],
+      "url": "https://my.feishu.cn/wiki/Kq6Yw9rBvixhsKkXhEGcx4fInn0?fromScene=spaceOverview"
+    }
+  ]
+}

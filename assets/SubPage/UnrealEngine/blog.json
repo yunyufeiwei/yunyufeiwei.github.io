@@ -1,0 +1,19 @@
+{
+  "key": "UnrealEngine",
+  "label": "Unreal Engine",
+  "icon": "uil-processor",
+  "page": "assets/SubPage/UnrealEngine/index.html",
+  "dir": "assets/SubPage/UnrealEngine",
+  "description": "Unreal Engine 材质、Niagara、PCG 与蓝图相关的实践记录。",
+  "filters": ["材质", "Niagara", "PCG", "蓝图"],
+  "externalUrl": "https://my.feishu.cn/wiki/AsjIwMj1liLIK7kX8wuc9EEAnad?fromScene=spaceOverview",
+  "articles": [
+    {
+      "title": "Unreal Engine 知识库",
+      "summary": "飞书知识库中的 Unreal 笔记合集：材质节点、Niagara 特效、PCG 程序化与蓝图实践。",
+      "date": "持续更新",
+      "tags": ["材质", "Niagara", "PCG"],
+      "url": "https://my.feishu.cn/wiki/AsjIwMj1liLIK7kX8wuc9EEAnad?fromScene=spaceOverview"
+    }
+  ]
+}

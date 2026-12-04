@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../../../">
+    <title>技术博客</title>
+    <link rel="icon" href="assets/Image/Icon/avatar.png" sizes="32x32"/>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css"/>
+    <link href="assets/css/SubPageStyle.css" rel="stylesheet" type="text/css"/>
+    <link href="assets/css/TechBlog.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+<div class="container" id="mainContainer">
+        <main class="main-content">
+            <!--==================== 文章列表视图 ====================-->
+            <section id="blogListView">
+                <header class="blog-topbar">
+                    <nav class="blog-site-nav" aria-label="主导航">
+                        <a class="blog-brand" href="index.html" aria-label="返回主页">
+                            <span class="blog-brand-mark" aria-hidden="true"></span>
+                            <span class="blog-brand-copy">
+                                <strong>返回主页</strong>
+                            </span>
+                        </a>
+                        <div class="blog-toolbar">
+                            <label class="blog-search" role="search">
+                                <i class="uil uil-search" aria-hidden="true"></i>
+                                <input id="blogCategorySearch" type="search" placeholder="搜索分类…" aria-label="搜索分类" autocomplete="off">
+                            </label>
+                            <div class="blog-site-links">
+                                <a class="blog-home-link" href="assets/SubPage/Editor/BlogEditor.html">管理分类链接</a>
+                            </div>
+                        </div>
+                    </nav>
+                </header>
+
+                <div class="blog-list" id="blogList">
+                    <!-- 分类卡片由 TechBlog.js 读取分类索引后动态渲染 -->
+                </div>
+
+                <div class="blog-empty" id="blogEmpty" style="display:none;">
+                    <i class="uil uil-file-search-alt"></i>
+                    <p>分类加载失败，请稍后重试。</p>
+                </div>
+
+                <div class="blog-back"><a href="index.html" class="blog-back-link"><i class="uil uil-arrow-left"></i> 返回主页</a></div>
+            </section>
+        </main>
+</div>
+<script src="assets/js/TechBlog.js"></script>
+    <script src="assets/js/site-footer.js"></script>
+</body>
+</html>

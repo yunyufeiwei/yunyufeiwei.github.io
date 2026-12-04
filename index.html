@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="zh-CN" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
+<html lang="zh-CN">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#11130f">
-    <meta name="description" content="陈雨的个人作品集，游戏场景美术设计与技术美术。">
-    <title>陈雨 | 游戏场景美术 · 技术美术</title>
+    <meta name="theme-color" content="#05080d">
+    <meta name="description" content="陈雨的个人作品集，游戏开发、场景美术与技术美术。">
+    <title>陈雨 | 游戏开发者 · 场景美术 · 技术美术</title>
     <link rel="icon" href="assets/Image/Icon/avatar.png" sizes="32x32">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
-<body>
+<body class="home-page">
 <header class="site-header" id="top">
     <nav class="nav-wrap" aria-label="主导航">
         <a class="brand" href="#top" aria-label="陈雨作品集首页"><span class="brand-mark"><img src="assets/Image/192.png" alt=""></span><span>YUNYUFEIWEI<span class="brand-dot">.</span></span></a>
@@ -20,397 +20,48 @@
             <span></span><span></span>
         </button>
         <div class="nav-links" id="nav-links">
-            <a href="#home">关于我</a>
-            <a href="#experience">工作经历</a>
-            <a href="#work">项目作品</a>
-            <a href="#journal">个人博客</a>
-            <a href="#resources">素材库</a>
-            <a href="#pipeline">项目工程</a>
-            <a class="nav-contact" href="#contact">联系我</a>
+            <a href="assets/SubPage/About/index.html">关于我</a>
+            <a href="assets/SubPage/GameArt/index.html">游戏美术</a>
+            <a href="assets/SubPage/Graphics/index.html">计算机图形学</a>
+            <a href="assets/SubPage/UnrealEngine/index.html">Unreal Engine</a>
+            <a href="assets/SubPage/UnityEngine/index.html">Unity Engine</a>
         </div>
     </nav>
 </header>
 
-<main>
-    <section class="hero" id="home" aria-label="陈雨的个人介绍">
-        <div class="hero-shade"></div>
-        <div class="hero-content page-width">
-            <div class="hero-copy">
-                <h1 class="hero-title">游戏美术师</h1>
-                <p class="eyebrow hero-eyebrow"> 场景模型师<span class="eyebrow-line"></span> 关卡美术师 <span class="eyebrow-line"></span> 技术美术师</p>
-                <ul class="hero-description">
-                    <li><span class="status-dot" aria-hidden="true"></span><span>拥有15+的游戏美术从业经验，具备扎实的专业能力。</span></li>
-                    <li><span class="status-dot" aria-hidden="true"></span><span>专注游戏美术创作与视觉实现，深耕美术全流程落地方案，熟悉全栈美术工作流程。</span></li>
-                    <li><span class="status-dot" aria-hidden="true"></span><span>喜欢实现精美的游戏画面，并且是在游戏世界中可流畅运行、可落地的。</span></li>
-                    <li><span class="status-dot" aria-hidden="true"></span><span>我的目标是将每一个想法变成游戏中的真实表现，创造像现实一样的体验。</span></li>
-                    <li><span class="status-dot" aria-hidden="true"></span><span>具有一定的团队与项目管理能力，项目风险把控意识，以及较好的团队沟通协作能力。</span></li>
-                </ul>
-                <div class="hero-actions">
-                    <a class="hero-button hero-button-primary" href="assets/pdf/个人简历-陈雨.pdf" download>下载简历 <span aria-hidden="true">↗</span></a>
-                    <a class="hero-button hero-button-secondary" href="#contact">联系我 <span aria-hidden="true">↗</span></a>
-                </div>
-                <nav class="social-links" aria-label="外部平台">
-                    <a href="https://www.zhihu.com/people/XiaoYu" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">知</span>知乎</a>
-                    <a href="https://space.bilibili.com/382898888/lists" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">B</span>哔哩哔哩</a>
-                    <a href="https://github.com/yunyufeiwei?tab=repositories" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⌘</span>GitHub</a>
-                    <a href="https://www.shadertoy.com/profile/?show=shaders" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">ST</span>ShaderToy</a>
-                </nav>
-            </div>
-            <div class="hero-code" aria-label="ShaderLab 材质着色器代码">
-                <div class="code-toolbar">
-                    <div class="code-window-dots"><i></i><i></i><i></i></div>
-                    <span>SimpleTexture.shader</span>
-                    <span class="code-language">SHADERLAB</span>
-                </div>
-                <div class="code-body" id="shader-code" role="region" aria-label="ShaderLab 源码，支持滚动查看">
-                    <p class="code-loading">正在加载 ShaderLab 代码…</p>
-                </div>
-                <div class="code-status"><span><i></i> SHADERLAB · URP</span><span>TEXTURE × COLOR</span></div>
-            </div>
-        </div>
-        <div class="tool-strip page-width" aria-label="主要创作工具">
-            <div class="tool-items">
-                <span class="tool-item" tabindex="0" aria-label="Photoshop，熟练度 90%">
-                    <img src="assets/Image/Icon/photoshop.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Photoshop</strong><span>熟练度 <b>90%</b></span><i><em style="width: 90%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="3ds Max，熟练度 95%">
-                    <img src="assets/Image/Icon/Max.ico" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>3ds Max</strong><span>熟练度 <b>95%</b></span><i><em style="width: 95%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Blender，熟练度 85%">
-                    <img src="assets/Image/Icon/Blender.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Blender</strong><span>熟练度 <b>85%</b></span><i><em style="width: 85%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Houdini，熟练度 80%">
-                    <img src="assets/Image/Icon/houdini.jpg" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Houdini</strong><span>熟练度 <b>80%</b></span><i><em style="width: 80%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="ZBrush，熟练度 85%">
-                    <img src="assets/Image/Icon/Zbursh.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>ZBrush</strong><span>熟练度 <b>85%</b></span><i><em style="width: 85%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Substance Painter，熟练度 90%">
-                    <img src="assets/Image/Icon/pt.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Substance Painter</strong><span>熟练度 <b>90%</b></span><i><em style="width: 90%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Substance Designer，熟练度 75%">
-                    <img src="assets/Image/Icon/SD.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Substance Designer</strong><span>熟练度 <b>75%</b></span><i><em style="width: 75%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="World Creator，熟练度 80%">
-                    <img src="assets/Image/Icon/worldCreator.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>World Creator</strong><span>熟练度 <b>80%</b></span><i><em style="width: 80%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Gaea，熟练度 75%">
-                    <img src="assets/Image/Icon/Gaea.ico" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Gaea</strong><span>熟练度 <b>75%</b></span><i><em style="width: 75%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Unreal Engine，熟练度 90%">
-                    <img src="assets/Image/Icon/unrealEngine.jpg" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Unreal Engine</strong><span>熟练度 <b>90%</b></span><i><em style="width: 90%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Unity，熟练度 75%">
-                    <img src="assets/Image/Icon/unityEngine.jpg" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Unity</strong><span>熟练度 <b>75%</b></span><i><em style="width: 75%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="HLSL，熟练度 85%">
-                    <img src="assets/Image/Icon/hlsl.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>HLSL</strong><span>熟练度 <b>85%</b></span><i><em style="width: 85%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="Python，熟练度 75%">
-                    <img src="assets/Image/Icon/python.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>Python</strong><span>熟练度 <b>75%</b></span><i><em style="width: 75%"></em></i></span>
-                </span>
-                <span class="tool-item" tabindex="0" aria-label="C#，熟练度 70%">
-                    <img src="assets/Image/Icon/C%23.png" alt="">
-                    <span class="tool-tooltip" aria-hidden="true"><strong>C#</strong><span>熟练度 <b>70%</b></span><i><em style="width: 70%"></em></i></span>
-                </span>
-            </div>
-        </div>
-    </section>
+<main class="intro" aria-label="陈雨的个人主页">
+    <div class="intro-bg" aria-hidden="true"></div>
+    <div class="intro-scrim" aria-hidden="true"></div>
 
-    <section class="experience section-space" id="experience">
-        <div class="page-width">
-            <div class="experience-heading">
-                <div>
-                    <h2>职业经历<span class="heading-period">.</span></h2>
-                </div>
-                <span class="work-count">2010 — 2026</span>
-            </div>
-            <div class="career-strip">
-                <article class="career-item">
-                    <strong>武汉多比特信息科技有限公司</strong><span>技术美术师</span><small>2026.10 — 至今</small>
-                    <div class="career-details">
-                        <ul>
-                            <li>游戏场景模型，制作材质与 Shader。</li>
-                        </ul>
-                        <p><b>参与项目</b></p>
-                        <ul>
-                            
-                        </ul>
-                    </div>
-                </article>
-                <article class="career-item">
-                    <strong>金山互动娱乐科技有限公司</strong><span>关卡美术师 / 技术美术师</span><small>2018.04 — 2026.07</small>
-                    <div class="career-details">
-                        <ul>
-                            <li>负责游戏场景模型、关卡地图制作及灯光烘焙。</li>
-                            <li>制作材质与 Shader，开发材质交互逻辑及编辑器工具。</li>
-                            <li>排查并处理渲染问题，进行美术性能优化。</li>
-                        </ul>
-                        <p><b>参与项目</b>《卧龙吟》《狩猎突袭》《科恩1939》</p>
-                        <ul>
-                            <li>参与 SLG 项目《卧龙吟》《狩猎突袭》的关卡地图制作，独立完成战斗地图，并参与多人协作的大世界地图分片制作。</li>
-                            <li>参与 FPS 项目《狩猎突袭》的场景、特效及部分 UI 材质 Shader 制作与美术编辑器工具开发；为关卡地图提供光照技术支持并处理渲染问题。</li>
-                            <li>参与 TPS 项目《科恩1939》，负责 Shader 与美术编辑器工具开发、渲染问题处理和性能优化，并制作可交互场景模型资产及关卡地图。</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="career-item">
-                    <strong>武汉水静科技有限公司</strong><span>场景模型师 / 关卡美术师</span><small>2016.05 — 2018.01</small>
-                    <div class="career-details">
-                        <ul>
-                            <li>制作 3D 手绘、三渲二及次世代场景，并进行内部质量审核。</li>
-                            <li>负责场景地图编辑。</li>
-                            <li>参与新人培养、团队与项目管理，以及甲方需求对接。</li>
-                        </ul>
-                        <p><b>参与项目</b>《通灵宝印》《大话西游手游》《梦幻西游手游3D版》</p>
-                    </div>
-                </article>
-                <article class="career-item">
-                    <strong>武汉渲奇数字科技有限公司</strong><span>场景模型师</span><small>2011.11 — 2016.05</small>
-                    <div class="career-details">
-                        <ul>
-                            <li>制作 3D 手绘及三渲二场景并进行渲染，负责内部质量审核。</li>
-                            <li>参与项目管理与甲方需求沟通。</li>
-                            <li>负责校企合作及在校场地日常管理。</li>
-                        </ul>
-                        <p><b>参与项目</b>《山脊赛车》《大唐无双》《武魂》《镇魔曲》《大话西游手游》等</p>
-                    </div>
-                </article>
-                <article class="career-item">
-                    <strong>武汉奇诺科技有限公司</strong><span>场景模型师</span><small>2010.09 — 2011.05</small>
-                    <div class="career-details">
-                        <ul>
-                            <li>制作三渲二场景。</li>
-                            <li>制作手绘场景。</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="work section-space" id="work">
-        <div class="page-width">
-            <div class="section-heading">
-                <div class="work-heading-copy">
-                    <h2>项目作品<span class="heading-period">.</span></h2>
-                </div>
-                <span class="work-count">SELECTED PROJECTS <b>·</b> <span id="showcase-current" aria-live="polite">01</span> / 04</span>
-            </div>
-            <div class="showcase" aria-roledescription="carousel" aria-label="精选作品轮播">
-                <div class="showcase-track">
-                    <article class="showcase-slide is-active" aria-hidden="false">
-                        <div class="showcase-copy">
-                            <p class="showcase-kicker">01 / SCENE MODEL</p>
-                            <h3>场景模型<span>.</span></h3>
-                            <p class="showcase-description">从原画结构拆解到模型贴图制作，建筑与场景资产的细节表达，让每一件模型都自然融入游戏世界。</p>
-                            <p class="showcase-tags">模型制作 <i>·</i> 贴图制作 </p>
-                            <a class="showcase-link" href="assets/SubPage/Protfolio/SceneModel.html">查看场景模型 <span aria-hidden="true">↗</span></a>
-                        </div>
-                        <a class="showcase-visual" href="assets/SubPage/Protfolio/SceneModel.html" tabindex="0" aria-label="查看场景模型作品">
-                            <img src="assets/Image/Work/Model/势力守护兽.png" alt="场景模型道具">
-                            <span class="showcase-image-index">SCENE MODEL / 01</span>
-                        </a>
-                    </article>
-                    <article class="showcase-slide" aria-hidden="true">
-                        <div class="showcase-copy">
-                            <p class="showcase-kicker">02 / STYLIZED WORLD</p>
-                            <h3>三渲二地图<span>.</span></h3>
-                            <p class="showcase-description">使用高模制作精细的模型细节表达，同时V-Ray进行材质的渲染表现，塑造具有较高辨识度的质感表现与整体效果呈现。</p>
-                            <p class="showcase-tags">三渲二</p>
-                            <a class="showcase-link" href="assets/SubPage/Protfolio/ThreeRenderingTwo.html">查看地图作品 <span aria-hidden="true">↗</span></a>
-                        </div>
-                        <a class="showcase-visual" href="assets/SubPage/Protfolio/ThreeRenderingTwo.html" tabindex="-1" aria-label="查看三渲二地图作品">
-                            <img src="assets/Image/Work/Level/【三渲二】东海龙宫.png" alt="东海龙宫" loading="lazy">
-                            <span class="showcase-image-index">STYLIZED MAP / 02</span>
-                        </a>
-                    </article>
-                    <article class="showcase-slide" aria-hidden="true">
-                        <div class="showcase-copy">
-                            <p class="showcase-kicker">03 / LEVEL ART</p>
-                            <h3>关卡地编<span>.</span></h3>
-                            <p class="showcase-description">基于剧情设计，以玩家体验导向。组织画面空间节奏，将地形、植被、建筑、光影等进行融合，构建可探索、有情绪的游戏场景关卡。</p>
-                            <p class="showcase-tags">地形塑造 <i>·</i> 关卡氛围 <i>·</i> 灯光表现</p>
-                            <a class="showcase-link" href="assets/SubPage/Protfolio/SceneArtist.html">查看关卡作品 <span aria-hidden="true">↗</span></a>
-                        </div>
-                        <a class="showcase-visual" href="assets/SubPage/Protfolio/SceneArtist.html" tabindex="-1" aria-label="查看关卡地编作品">
-                            <img src="assets/Image/Work/Level/废土_03.png" alt="关卡地编场景" loading="lazy">
-                            <span class="showcase-image-index">LEVEL ART / 03</span>
-                        </a>
-                    </article>
-                    <article class="showcase-slide" aria-hidden="true">
-                        <div class="showcase-copy">
-                            <p class="showcase-kicker">04 / TECHNICAL ART</p>
-                            <h3>技术美术<span>.</span></h3>
-                            <p class="showcase-description">为解决问题而存在，通过技术手段解决美术效果表现与引擎实现。</br>使用着色器开发提高材质质感表现效果，运用程序化、工具流程，让场景制作更高效、更稳定地落地。</p>
-                            <p class="showcase-tags">材质开发 <i>·</i> 工具开发 <i>·</i> 场景优化 <i>·</i>PCG 工作流</p>
-                            <a class="showcase-link" href="assets/SubPage/Protfolio/TechnicalArtist.html">查看技术美术作品 <span aria-hidden="true">↗</span></a>
-                        </div>
-                        <a class="showcase-visual" href="assets/SubPage/Protfolio/TechnicalArtist.html" tabindex="-1" aria-label="查看技术美术作品">
-                            <img src="assets/Image/Work/Rendering/【Role】老虎.png" alt="老虎" loading="lazy">
-                            <span class="showcase-image-index">TECH ART / 04</span>
-                        </a>
-                    </article>
-                </div>
-            </div>
-            <div class="showcase-controls" aria-label="作品轮播控制">
-                <div class="showcase-pagination">
-                    <button class="showcase-dot is-active" type="button" aria-label="显示第 1 个作品" aria-current="true"></button>
-                    <button class="showcase-dot" type="button" aria-label="显示第 2 个作品" aria-current="false"></button>
-                    <button class="showcase-dot" type="button" aria-label="显示第 3 个作品" aria-current="false"></button>
-                    <button class="showcase-dot" type="button" aria-label="显示第 4 个作品" aria-current="false"></button>
-                </div>
-                <div class="showcase-arrows">
-                    <button class="showcase-arrow showcase-prev" type="button" aria-label="上一个作品">←</button>
-                    <button class="showcase-arrow showcase-next" type="button" aria-label="下一个作品">→</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="journal section-space" id="journal">
-        <div class="page-width">
-            <div class="section-heading">
-                <div class="work-heading-copy">
-                    <h2>博客分类<span class="heading-period">.</span></h2>
-                    <p>按主题整理外部笔记与资料，点击分类卡片直接访问对应链接。</p>
-                </div>
-                <a class="text-link journal-all" href="assets/SubPage/Blog/TechBlog.html">全部分类 <span aria-hidden="true">↗</span></a>
-            </div>
-            <div class="journal-grid journal-category-grid" id="journalCategoryGrid">
-                <p class="journal-category-loading">正在加载分类...</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="resources section-space" id="resources">
-        <div class="page-width">
-            <div class="section-heading">
-                <div class="work-heading-copy">
-                    <h2>素材库<span class="heading-period">.</span></h2>
-                    <p>按资源类型整理常用美术资料与制作工具，点击分类查看详情。</p>
-                </div>
-                <span class="work-count">COLLECTION / 04</span>
-            </div>
-            <div class="resource-grid" aria-label="素材库分类">
-                <a class="resource-card resource-card-material" href="assets/SubPage/Library/MaterialReferences.html">
-                    <span class="resource-identity"><span class="resource-index">01</span><span class="project-type">MATERIAL REFERENCES</span></span>
-                    <strong class="resource-title">材质参考图</strong>
-                    <span class="resource-preview">
-                        <span class="resource-description">整理材质表现、色彩、光照与场景氛围参考。</span>
-                        <img class="resource-thumbnail" src="assets/Image/Library/Material.jpg" alt="游戏材质参考球与不同表面纹理展示" loading="lazy">
-                    </span>
-                    <span class="resource-link">查看分类 <span aria-hidden="true">↗</span></span>
-                </a>
-                <a class="resource-card resource-card-texture" href="assets/SubPage/Library/TextureLibrary.html">
-                    <span class="resource-identity"><span class="resource-index">02</span><span class="project-type">TEXTURE COLLECTION</span></span>
-                    <strong class="resource-title">纹理贴图集</strong>
-                    <span class="resource-preview">
-                        <span class="resource-description">收录可用于场景制作的纹理、贴图与相关素材。</span>
-                        <img class="resource-thumbnail" src="assets/Image/Library/Texture/棋盘格/T_Check_01.png" alt="彩色棋盘格纹理贴图预览" loading="lazy">
-                    </span>
-                    <span class="resource-link">查看分类 <span aria-hidden="true">↗</span></span>
-                </a>
-                <a class="resource-card resource-card-functions" href="assets/SubPage/Library/MaterialFunctions.html">
-                    <span class="resource-identity"><span class="resource-index">03</span><span class="project-type">MATERIAL FUNCTIONS</span></span>
-                    <strong class="resource-title">材质函数库</strong>
-                    <span class="resource-preview">
-                        <span class="resource-description">沉淀可复用的材质函数、节点逻辑与使用说明。</span>
-                        <img class="resource-thumbnail" src="assets/Image/Library/MaterialFunction.jpeg" alt="材质函数节点与手册" loading="lazy">
-                    </span>
-                    <span class="resource-link">查看分类 <span aria-hidden="true">↗</span></span>
-                </a>
-                <a class="resource-card" href="assets/SubPage/Library/ToolResources.html">
-                    <span class="resource-identity"><span class="resource-index">04</span><span class="project-type">TOOLS & RESOURCE PACKS</span></span>
-                    <strong class="resource-title">工具资源包</strong>
-                    <span class="resource-description">整理制作工具、脚本插件与可复用的项目资源包。</span>
-                    <span class="resource-link">查看分类 <span aria-hidden="true">↗</span></span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="pipeline section-space" id="pipeline">
-        <div class="page-width">
-            <div class="section-heading">
-                <div class="work-heading-copy">
-                    <h2>项目工程<span class="heading-period">.</span></h2>
-                    <p>研究与学习一些项目工程，分析制作方式与使用到的技术，对已分析研究过的工程进行归档。</p>
-                </div>
-                <span class="work-count">PIPELINE / 01</span>
-            </div>
-            <div class="pipeline-grid">
-                <a class="pipeline-card" href="assets/SubPage/Project/UnityEngine.html"><span>01 / PLAN</span>
-                    <h3>UnityEngine项目</h3>
-                    <p>研究与学习Unity项目工程。</p>
-                    <p>分析使用到的代码编程、材质算法，效果表现等使用技巧。</p>
-                    <p>对项目工程研究学习关键点进行笔记记录整理。</p>
-                </a>
-                <a class="pipeline-card" href="assets/SubPage/Project/UnrealEngine.html"><span>02 / BUILD</span>
-                    <h3>UnrealEngine项目</h3>
-                    <p>研究与学习Unreal项目工程。</p>
-                    <p>分析使用到的蓝图编程、材质算法，效果表现等使用技巧。</p>
-                    <p>对项目工程研究学习关键点进行笔记记录整理。</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact section-space" id="contact">
-        <div class="page-width contact-panel">
-            <div class="contact-intro">
-                <p class="contact-eyebrow">LET'S CONNECT</p>
-                <h2>联系我<span class="heading-period">.</span></h2>
-                <p>期待与你合作，欢迎通过以下方式联系。</p>
-            </div>
-            <div class="contact-card">
-                <a class="contact-row" href="QQ:328800436">
-                    <span class="contact-row-label"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-3.1 0-5.5 2.7-5.5 6 0 1.1.3 2.1.8 3-.8.9-1.3 2.1-1.3 3.4 0 1.6.7 2.8 1.7 2.8.8 0 1.2-.7 1.4-1.6.8.5 1.8.8 2.9.8s2.1-.3 2.9-.8c.2.9.6 1.6 1.4 1.6 1 0 1.7-1.2 1.7-2.8 0-1.3-.5-2.5-1.3-3.4.5-.9.8-1.9.8-3 0-3.3-2.4-6-5.5-6Z"/><path d="M10 10h.01M14 10h.01M10 13.5c1.2.8 2.8.8 4 0"/></svg>QQ</span>
-                    <span class="contact-row-value">328800436</span>
-                    <span class="contact-row-arrow" aria-hidden="true">›</span>
-                </a>
-                <a class="contact-row" href="wechat:cy328800436">
-                    <span class="contact-row-label"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 11.5c0-2.8-2.4-5-5.4-5s-5.4 2.2-5.4 5c0 1.6.8 3 2.1 3.9l-.5 1.9 2.3-1.2c.5.2 1 .3 1.5.3" transform="translate(4 0)"/><path d="M14 12.5c-3.1 0-5.6 2-5.6 4.5s2.5 4.5 5.6 4.5c.7 0 1.4-.1 2-.3l2.3 1.1-.5-1.8c1.1-.8 1.8-2 1.8-3.5 0-2.5-2.5-4.5-5.6-4.5Z"/><path d="M7 10h.01M11 10h.01M12 17h.01M15.5 17h.01"/></svg>微信</span>
-                    <span class="contact-row-value">cy328800436</span>
-                    <span class="contact-row-arrow" aria-hidden="true">›</span>
-                </a>
-                <a class="contact-row" href="mailto:328800436@qq.com">
-                    <span class="contact-row-label"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>电子邮箱</span>
-                    <span class="contact-row-value">328800436@qq.com</span>
-                    <span class="contact-row-arrow" aria-hidden="true">›</span>
-                </a>
-                <div class="contact-row">
-                    <span class="contact-row-label"><svg class="contact-row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg>所在位置</span>
-                    <span class="contact-row-value">中国 · 武汉</span>
-                    <span class="contact-row-arrow" aria-hidden="true"></span>
-                </div>
-            </div>
-        </div>
-    </section>
-</main>
-
-<footer class="site-footer">
-    <div class="page-width footer-inner">
-        <a class="brand" href="#top" aria-label="回到作品集首页"><span class="brand-mark"><img src="assets/Image/192.png" alt=""></span><span>CHEN YU<span class="brand-dot">.</span></span></a>
-        <span>生命不息 · 热爱不止</span>
-        <small>© <span id="current-year">2026</span> 陈雨 · 个人网页</small>
+    <div class="intro-content">
+        <p class="intro-eyebrow">HELLO, WORLD.</p>
+        <h1 class="intro-title">I'm Chen Yu<span class="intro-dot">.</span></h1>
+        <p class="intro-goal">My goal is the stars and the sea.</p>
+        <p class="intro-roles">
+            <span>GAME DEVELOPER</span>
+            <span>SCENE ARTIST</span>
+            <span>TECHNICAL ARTIST</span>
+        </p>
+        <a class="intro-more" href="assets/SubPage/About/index.html">More About Me <span class="intro-more-icon" aria-hidden="true"></span></a>
     </div>
-</footer>
+
+    <footer class="intro-footer" id="contact">
+        <nav class="intro-social" aria-label="外部平台">
+            <a href="https://www.zhihu.com/people/XiaoYu" target="_blank" rel="noopener noreferrer" aria-label="知乎"><span class="social-icon" aria-hidden="true">知</span>知乎</a>
+            <a href="https://space.bilibili.com/382898888/lists" target="_blank" rel="noopener noreferrer" aria-label="哔哩哔哩"><span class="social-icon" aria-hidden="true">B</span>哔哩哔哩</a>
+            <a href="https://github.com/yunyufeiwei?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><span class="social-icon" aria-hidden="true">GH</span>GitHub</a>
+            <a href="https://www.shadertoy.com/profile/?show=shaders" target="_blank" rel="noopener noreferrer" aria-label="ShaderToy"><span class="social-icon" aria-hidden="true">ST</span>ShaderToy</a>
+        </nav>
+        <div class="site-footer">
+            <a class="footer-brand" href="#top">
+                <span class="footer-avatar"><img src="assets/Image/Icon/avatar.png" alt="陈雨头像"></span>
+                <span>CHEN YU<span class="footer-dot">.</span></span>
+            </a>
+            <p class="footer-motto">生命不息，学习不止</p>
+            <p class="footer-copy">© <span id="current-year">2026</span> 陈雨 · 个人网页</p>
+        </div>
+    </footer>
+</main>
 <script src="assets/js/portfolio.js"></script>
-<script src="assets/js/TechBlog.js"></script>
 </body>
 </html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../../../">
+    <title>写文章 · 陈雨的技术博客</title>
+    <meta name="description" content="在站内直接撰写文章并保存为卡片。">
+    <link rel="icon" href="assets/Image/192.png">
+    <link rel="stylesheet" href="assets/css/SubPageStyle.css">
+    <link rel="stylesheet" href="assets/css/TechBlog.css">
+    <link rel="stylesheet" href="assets/css/blog-writer.css">
+</head>
+<body class="writer-page-body">
+    <header class="writer-topbar">
+        <a class="writer-back" id="writerBack" href="assets/SubPage/Editor/TechBlog.html">
+            <i class="uil uil-arrow-left" aria-hidden="true"></i> 返回主题
+        </a>
+        <div class="writer-actions">
+            <span class="writer-topic" id="writerTopicLabel">写文章</span>
+            <button type="button" class="writer-btn writer-btn-ghost" id="writerConnect">连接项目目录</button>
+            <button type="button" class="writer-btn writer-btn-primary" id="writerSave">保存文章</button>
+        </div>
+    </header>
+
+    <main class="writer-shell">
+        <p class="writer-status" id="writerStatus" role="status"></p>
+        <p class="writer-error" id="writerLoadError" hidden></p>
+
+        <form class="writer-form" id="writerForm" autocomplete="off">
+            <div class="writer-grid">
+                <label class="writer-field writer-field-wide">
+                    <span>文章标题</span>
+                    <input id="writerTitle" type="text" maxlength="120" placeholder="例如：材质系统入门笔记" required>
+                </label>
+                <label class="writer-field">
+                    <span>目录名（可选）</span>
+                    <input id="writerSlug" type="text" maxlength="80" placeholder="自动生成，如 2026-12-04-material-basics">
+                </label>
+                <label class="writer-field">
+                    <span>标签（逗号分隔）</span>
+                    <input id="writerTags" type="text" placeholder="场景, 材质, 关卡">
+                </label>
+                <label class="writer-field writer-field-wide">
+                    <span>摘要</span>
+                    <textarea id="writerSummary" rows="2" maxlength="300" placeholder="一句话说明这篇文章的内容"></textarea>
+                </label>
+            </div>
+
+            <div class="writer-cover-row">
+                <label class="writer-cover-pick">
+                    <span>封面图（可选）</span>
+                    <input id="writerCover" type="file" accept="image/*">
+                </label>
+                <div class="writer-cover-preview" id="writerCoverPreview" hidden>
+                    <img id="writerCoverImage" alt="封面预览">
+                    <button type="button" id="writerCoverClear">移除封面</button>
+                </div>
+            </div>
+
+            <div class="writer-editor">
+                <div class="writer-toolbar" role="toolbar" aria-label="正文格式">
+                    <button type="button" data-cmd="formatBlock" data-value="h2" title="二级标题">H2</button>
+                    <button type="button" data-cmd="formatBlock" data-value="h3" title="三级标题">H3</button>
+                    <button type="button" data-cmd="bold" title="加粗"><strong>B</strong></button>
+                    <button type="button" data-cmd="italic" title="斜体"><em>I</em></button>
+                    <button type="button" data-cmd="underline" title="下划线"><u>U</u></button>
+                    <button type="button" data-cmd="strikeThrough" title="删除线"><s>S</s></button>
+                    <button type="button" data-cmd="insertUnorderedList" title="无序列表">• 列表</button>
+                    <button type="button" data-cmd="insertOrderedList" title="有序列表">1. 列表</button>
+                    <button type="button" data-cmd="formatBlock" data-value="blockquote" title="引用">引用</button>
+                    <button type="button" data-cmd="formatBlock" data-value="pre" title="代码块">代码</button>
+                    <button type="button" data-cmd="createLink" title="插入链接">链接</button>
+                    <button type="button" id="writerInsertImage" title="插入图片">图片</button>
+                </div>
+                <div class="writer-body" id="writerBody" contenteditable="true" data-placeholder="像写飞书文档一样开始写作，支持直接粘贴截图…"></div>
+            </div>
+
+            <input type="file" id="writerImageInput" accept="image/*" multiple hidden>
+            <p class="writer-hint">保存时会写入本地项目目录：<code>assets/SubPage/&lt;主题&gt;/cards/&lt;目录名&gt;/</code>。首次使用需选择一次站点根目录；部署上线仍需自行提交并推送 Git。</p>
+        </form>
+    </main>
+
+    <script src="assets/js/article-writer.js"></script>
+    <script src="assets/js/site-footer.js"></script>
+</body>
+</html>

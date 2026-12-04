@@ -1,0 +1,19 @@
+{
+  "key": "graphics",
+  "label": "计算机图形学",
+  "icon": "uil-brackets-curly",
+  "page": "assets/SubPage/Graphics/index.html",
+  "dir": "assets/SubPage/Graphics",
+  "description": "渲染管线、着色器数学、光照模型与图形学原理的学习笔记。",
+  "filters": ["渲染管线", "着色器", "光照"],
+  "externalUrl": "https://my.feishu.cn/wiki/E6dkwXF5eikuQTkEXtYcnUYcnYb?fromScene=spaceOverview",
+  "articles": [
+    {
+      "title": "计算机图形学知识库",
+      "summary": "飞书知识库中的图形学笔记合集：渲染管线、着色器数学、光照与后处理原理。",
+      "date": "持续更新",
+      "tags": ["渲染管线", "着色器", "光照"],
+      "url": "https://my.feishu.cn/wiki/E6dkwXF5eikuQTkEXtYcnUYcnYb?fromScene=spaceOverview"
+    }
+  ]
+}

@@ -83,6 +83,8 @@
 
     const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
     const panels = Array.from(content.querySelectorAll('[role="tabpanel"]'));
+    // 嵌入手册弹窗时不同步 URL hash，避免影响宿主页面
+    const isEmbedded = Boolean(document.querySelector('.shader-ref-modal'));
 
     function activate(tab, moveFocus = false, addHistory = false) {
         tabs.forEach((item) => {
@@ -92,6 +94,7 @@
         });
         panels.forEach((panel) => { panel.hidden = panel.id !== tab.getAttribute('aria-controls'); });
         if (moveFocus) tab.focus();
+        if (isEmbedded) return;
         const hash = `#${tab.dataset.tab}`;
         if (location.hash !== hash) {
             const method = addHistory ? 'pushState' : 'replaceState';
@@ -120,7 +123,11 @@
         activate(tab);
     }
 
-    window.addEventListener('popstate', activateFromHash);
-    window.addEventListener('hashchange', activateFromHash);
-    activateFromHash();
+    if (isEmbedded) {
+        activate(tabs[0]);
+    } else {
+        window.addEventListener('popstate', activateFromHash);
+        window.addEventListener('hashchange', activateFromHash);
+        activateFromHash();
+    }
 })();

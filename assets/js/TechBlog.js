@@ -2,11 +2,23 @@
     'use strict';
 
     const MANIFEST_URL = 'assets/data/blog.json';
-    // 首页「博客分类」只展示 blog.json 中的前 6 个分类；完整分类列表在博客页（TechBlog.html）中展示
-    const HOME_CATEGORY_LIMIT = 6;
     const $blogList = document.getElementById('blogList');
-    const $journalGrid = document.getElementById('journalCategoryGrid');
     const $empty = document.getElementById('blogEmpty');
+    const $search = document.getElementById('blogCategorySearch');
+
+    // 分类搜索：按卡片文字内容过滤
+    function applyCategorySearch() {
+        if (!$blogList || !$search) return;
+        const keyword = $search.value.trim().toLowerCase();
+        $blogList.querySelectorAll('.blog-card').forEach(function (card) {
+            const matched = !keyword || card.textContent.toLowerCase().indexOf(keyword) !== -1;
+            card.style.display = matched ? '' : 'none';
+        });
+    }
+
+    if ($search) {
+        $search.addEventListener('input', applyCategorySearch);
+    }
 
     function safeExternalUrl(value) {
         if (!value) return '';
@@ -21,30 +33,33 @@
     function createVisual(category, className) {
         const visual = document.createElement('span');
         visual.className = className;
-        if (category.iconImage && category.iconImage.indexOf('assets/') === 0) {
-            const image = document.createElement('img');
-            image.src = category.iconImage;
-            image.alt = '';
-            image.loading = 'lazy';
-            visual.appendChild(image);
-        } else {
-            const icon = document.createElement('i');
-            icon.className = 'uil ' + (category.icon || 'uil-bookmark');
-            icon.setAttribute('aria-hidden', 'true');
-            visual.appendChild(icon);
-        }
+        const icon = document.createElement('i');
+        icon.className = 'uil ' + (category.icon || 'uil-bookmark');
+        icon.setAttribute('aria-hidden', 'true');
+        visual.appendChild(icon);
         return visual;
     }
 
-    function renderBlogCard(category) {
+    function linkCategoryCard(card, category) {
+        // 有本地主题页时优先跳转主题页，否则回退到外部链接
+        if (category.page) {
+            card.href = category.page;
+            return '查看主题笔记 →';
+        }
         const url = safeExternalUrl(category.externalUrl);
-        const card = document.createElement(url ? 'a' : 'article');
-        card.className = 'blog-card blog-category-card';
         if (url) {
             card.href = url;
             card.target = '_blank';
             card.rel = 'noopener noreferrer';
+            return '打开外部链接 ↗';
         }
+        return '外部链接待添加';
+    }
+
+    function renderBlogCard(category) {
+        const card = document.createElement(category.page || safeExternalUrl(category.externalUrl) ? 'a' : 'article');
+        card.className = 'blog-card blog-category-card';
+        const actionText = linkCategoryCard(card, category);
         card.appendChild(createVisual(category, 'blog-category-visual'));
         const name = document.createElement('span');
         name.className = 'blog-category-name';
@@ -52,33 +67,8 @@
         card.appendChild(name);
         const action = document.createElement('span');
         action.className = 'blog-category-action';
-        action.textContent = url ? '打开外部链接 ↗' : '外部链接待添加';
+        action.textContent = actionText;
         card.appendChild(action);
-        return card;
-    }
-
-    function renderHomeCard(category) {
-        const url = safeExternalUrl(category.externalUrl);
-        const card = document.createElement(url ? 'a' : 'article');
-        card.className = 'journal-card journal-category-card';
-        if (url) {
-            card.href = url;
-            card.target = '_blank';
-            card.rel = 'noopener noreferrer';
-        }
-        const image = document.createElement('div');
-        image.className = 'journal-image';
-        image.appendChild(createVisual(category, 'journal-category-visual'));
-        card.appendChild(image);
-        const content = document.createElement('div');
-        content.className = 'journal-content';
-        const title = document.createElement('h3');
-        title.textContent = category.label || '';
-        const action = document.createElement('span');
-        action.className = 'journal-read';
-        action.textContent = url ? '打开外部链接 ↗' : '外部链接待添加';
-        content.append(title, action);
-        card.appendChild(content);
         return card;
     }
 
@@ -92,12 +82,14 @@
     function showLoadError() {
         if ($empty) $empty.style.display = 'block';
         if ($blogList) $blogList.replaceChildren();
-        if ($journalGrid) {
-            const message = document.createElement('p');
-            message.className = 'journal-category-loading';
-            message.textContent = '分类加载失败，请稍后重试。';
-            $journalGrid.replaceChildren(message);
-        }
+    }
+
+    function loadCategory(entry) {
+        return fetch(entry.config, { cache: 'no-cache' })
+            .then(function (response) {
+                if (!response.ok) throw new Error('HTTP ' + response.status);
+                return response.json();
+            });
     }
 
     fetch(MANIFEST_URL, { cache: 'no-cache' })
@@ -106,23 +98,28 @@
             return response.json();
         })
         .then(function (manifest) {
-            const categories = manifest && Array.isArray(manifest.categories)
-                ? manifest.categories
+            const entries = manifest && Array.isArray(manifest.categories)
+                ? manifest.categories.filter(function (entry) { return entry && entry.config; })
                 : [];
-            // 只校验分类不能为空，不再限制固定 6 个，新增分类（如 AI 知识库）不会导致整页加载失败
-            if (!categories.length) {
-                throw new Error('博客分类配置为空');
+            if (!entries.length) {
+                throw new Error('博客分类索引为空');
             }
-
+            // 各分类配置独立存放，逐个加载；单个失败不影响其他分类
+            return Promise.all(entries.map(function (entry) {
+                return loadCategory(entry).catch(function (error) {
+                    console.warn('[BlogCategories] 分类配置加载失败:', entry.config, error);
+                    return null;
+                });
+            }));
+        })
+        .then(function (categories) {
+            const visible = categories.filter(Boolean);
             if ($blogList) {
-                // 博客页：展示全部分类，新增的分类（如 AI 知识库）会出现在这里
-                appendCards($blogList, categories, renderBlogCard);
+                // 博客页：展示全部分类
+                appendCards($blogList, visible, renderBlogCard);
+                applyCategorySearch();
             }
-            if ($journalGrid) {
-                // 首页：只展示前 6 个分类，超出的部分需点击「更多」进入博客页查看
-                appendCards($journalGrid, categories.slice(0, HOME_CATEGORY_LIMIT), renderHomeCard);
-            }
-            if ($empty) $empty.style.display = 'none';
+            if ($empty) $empty.style.display = visible.length ? 'none' : 'block';
         })
         .catch(function (error) {
             console.error('[BlogCategories] 加载分类失败:', error);

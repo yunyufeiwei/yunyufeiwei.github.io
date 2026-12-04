@@ -3302,7 +3302,7 @@ om=MSDN#vertex-shader-semantics`,
         "entries": [
           {
             "title": "MathFunction",
-            "image": "assets/Image/Library/MathFunction.png"
+            "image": "assets/Image/UnityEngine/MathFunction.png"
           }
         ]
       }

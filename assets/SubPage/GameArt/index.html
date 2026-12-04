@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../../../">
+    <title>游戏美术 · 技术博客</title>
+    <link rel="icon" href="assets/Image/Icon/avatar.png" sizes="32x32"/>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css"/>
+    <link href="assets/css/SubPageStyle.css" rel="stylesheet" type="text/css"/>
+    <link href="assets/css/TechBlog.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body class="blog-topic-page">
+<div class="container" id="mainContainer">
+    <main class="main-content">
+        <section id="blogListView">
+            <header class="blog-topbar">
+                <nav class="blog-site-nav" aria-label="主导航">
+                    <a class="blog-brand" href="index.html" aria-label="返回主页">
+                        <span class="blog-brand-mark" aria-hidden="true"></span>
+                        <span class="blog-brand-copy">
+                            <strong>返回主页</strong>
+                        </span>
+                    </a>
+                    <div class="blog-toolbar">
+                        <div class="blog-topic-filters" id="blogTopicFilters" aria-label="文章分类"></div>
+                        <label class="blog-search" role="search">
+                            <i class="uil uil-search" aria-hidden="true"></i>
+                            <input id="blogTopicSearch" type="search" placeholder="搜索卡片…" aria-label="搜索卡片" autocomplete="off">
+                        </label>
+                        <div class="blog-site-links">
+                            <a class="blog-write-link" href="assets/SubPage/Editor/Writer.html?topic=art">写文章</a>
+                            <a class="blog-home-link" href="assets/SubPage/Editor/TechBlog.html">全部分类</a>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+
+            <div class="blog-list" id="blogTopicList"></div>
+
+            <div class="blog-empty" id="blogTopicEmpty" hidden>
+                <i class="uil uil-file-search-alt"></i>
+                <p>该主题的文章正在整理中。</p>
+            </div>
+
+            <div class="blog-more"><button class="blog-more-btn" id="blogTopicMore" type="button" hidden>查看更多</button></div>
+        </section>
+    </main>
+</div>
+
+<script src="assets/js/blog-topic.js"></script>
+    <script src="assets/js/site-footer.js"></script>
+</body>
+</html>

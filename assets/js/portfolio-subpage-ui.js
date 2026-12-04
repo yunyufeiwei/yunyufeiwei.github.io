@@ -1,14 +1,9 @@
 (function() {
     const nav = document.querySelector('.top-nav');
     const fileName = window.location.pathname.split('/').pop();
-    const pageTitle = {
-        'ThreeRenderingTwo.html': '三渲二场景作品展示库',
-        'SceneArtist.html': '场景美术作品展示库',
-        'TechnicalArtist.html': '技术美术作品展示库'
-    }[fileName] || '游戏作品展示库';
 
     if (nav) {
-        nav.innerHTML = '<div class="nav-brand"><span class="nav-mark" aria-hidden="true"></span><div class="nav-brand-copy"><strong>我的作品</strong><span class="nav-divider" aria-hidden="true"></span><span>' + pageTitle + '</span></div></div>';
+        nav.innerHTML = '<a class="nav-brand nav-back" href="index.html"><span class="nav-mark" aria-hidden="true"></span><div class="nav-brand-copy"><strong>返回主页</strong></div></a>';
         const linkItems = {
             'SceneArtist.html': [{ label: '更多关卡地编 ↗', href: 'https://my.feishu.cn/wiki/RMz3waM1jiYyLvkB24kccMdpnGh?fromScene=spaceOverview' }],
             'TechnicalArtist.html': [

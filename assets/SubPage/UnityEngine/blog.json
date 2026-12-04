@@ -1,0 +1,19 @@
+{
+  "key": "UnityEngine",
+  "label": "Unity Engine",
+  "icon": "uil-processor",
+  "page": "assets/SubPage/UnityEngine/index.html",
+  "dir": "assets/SubPage/UnityEngine",
+  "description": "Unity URP、Shader Graph、粒子与编辑器工具的开发笔记。",
+  "filters": ["URP", "Shader", "粒子", "工具"],
+  "externalUrl": "https://my.feishu.cn/wiki/LaNmwmZ7hi01BQkA7RJc9e4nn9b?fromScene=spaceOverview",
+  "articles": [
+    {
+      "title": "Unity Engine 知识库",
+      "summary": "飞书知识库中的 Unity 笔记合集：URP 渲染、Shader Graph、粒子特效与编辑器工具。",
+      "date": "持续更新",
+      "tags": ["URP", "Shader", "工具"],
+      "url": "https://my.feishu.cn/wiki/LaNmwmZ7hi01BQkA7RJc9e4nn9b?fromScene=spaceOverview"
+    }
+  ]
+}

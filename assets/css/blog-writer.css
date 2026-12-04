@@ -1,0 +1,267 @@
+/* 站内写作页 */
+.writer-page-body {
+    min-height: 100vh;
+    margin: 0;
+}
+
+.writer-topbar {
+    position: sticky;
+    z-index: 30;
+    top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 20px;
+    padding: 12px clamp(16px, 3vw, 32px);
+    border-bottom: 1px solid rgba(140, 162, 192, .14);
+    background: rgba(6, 10, 16, .92);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+}
+
+.writer-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #cfdaea;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.writer-back:hover { color: #31e3e4; }
+
+.writer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.writer-topic {
+    color: #7de8eb;
+    font-size: 12px;
+    letter-spacing: .08em;
+}
+
+.writer-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: border-color .2s, color .2s, background .2s;
+}
+
+.writer-btn-ghost {
+    border: 1px solid rgba(140, 162, 192, .28);
+    color: #c3cfdf;
+    background: rgba(255, 255, 255, .04);
+}
+
+.writer-btn-ghost:hover { border-color: rgba(49, 227, 228, .5); color: #7de8eb; }
+
+.writer-btn-primary {
+    border: 1px solid #31e3e4;
+    color: #06121f;
+    background: #31e3e4;
+}
+
+.writer-btn-primary:hover { background: #7de8eb; }
+
+.writer-btn:disabled { opacity: .5; cursor: not-allowed; }
+
+.writer-shell {
+    width: min(1080px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: clamp(20px, 3vw, 36px) 0 20px;
+}
+
+.writer-status {
+    min-height: 18px;
+    margin: 0 0 12px;
+    color: #7de8eb;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.writer-status.is-error { color: #ff9a9a; }
+
+.writer-error {
+    margin: 0 0 18px;
+    padding: 16px;
+    border: 1px solid rgba(255, 120, 120, .35);
+    border-radius: 12px;
+    color: #ffb3b3;
+    background: rgba(80, 20, 20, .28);
+    font-size: 13px;
+}
+
+.writer-form {
+    padding: clamp(18px, 3vw, 30px);
+    border: 1px solid rgba(140, 162, 192, .18);
+    border-radius: 18px;
+    background: rgba(18, 20, 26, .68);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.writer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.writer-field {
+    display: grid;
+    gap: 7px;
+    color: #93a3ba;
+    font-size: 12px;
+}
+
+.writer-field-wide { grid-column: 1 / -1; }
+
+.writer-field input,
+.writer-field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid rgba(140, 162, 192, .24);
+    border-radius: 9px;
+    color: #e6edf7;
+    background: rgba(8, 10, 14, .7);
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+    outline: none;
+    resize: vertical;
+    transition: border-color .2s;
+}
+
+.writer-field input:focus,
+.writer-field textarea:focus { border-color: rgba(49, 227, 228, .55); }
+
+.writer-cover-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.writer-cover-pick {
+    display: grid;
+    gap: 7px;
+    color: #93a3ba;
+    font-size: 12px;
+}
+
+.writer-cover-pick input { color: #aab8ca; font-size: 11px; }
+
+.writer-cover-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.writer-cover-preview[hidden] { display: none; }
+
+.writer-cover-preview img {
+    display: block;
+    width: 160px;
+    aspect-ratio: 16 / 9;
+    border: 1px solid rgba(140, 162, 192, .22);
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.writer-cover-preview button {
+    padding: 6px 12px;
+    border: 1px solid rgba(140, 162, 192, .26);
+    border-radius: 999px;
+    color: #aab8ca;
+    background: rgba(255, 255, 255, .04);
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.writer-cover-preview button:hover { border-color: rgba(255, 140, 140, .5); color: #ffb3b3; }
+
+.writer-editor {
+    margin-top: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(140, 162, 192, .2);
+    border-radius: 14px;
+    background: rgba(8, 10, 14, .52);
+}
+
+.writer-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px;
+    border-bottom: 1px solid rgba(140, 162, 192, .14);
+    background: rgba(6, 10, 16, .72);
+}
+
+.writer-toolbar button {
+    padding: 6px 10px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    color: #aab8ca;
+    background: transparent;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: color .18s, background .18s, border-color .18s;
+}
+
+.writer-toolbar button:hover {
+    border-color: rgba(49, 227, 228, .32);
+    color: #7de8eb;
+    background: rgba(49, 227, 228, .08);
+}
+
+.writer-body {
+    min-height: 460px;
+    padding: 20px 22px;
+    color: #c3cede;
+    font-size: 14px;
+    line-height: 1.9;
+    outline: none;
+    overflow-wrap: anywhere;
+}
+
+.writer-body:empty::before {
+    color: #6f7f95;
+    content: attr(data-placeholder);
+    pointer-events: none;
+}
+
+.writer-body h2 { margin: 26px 0 10px; color: #f1f5fc; font-size: 22px; }
+.writer-body h3 { margin: 20px 0 8px; color: #e8eef8; font-size: 17px; }
+.writer-body p { margin: 0 0 14px; }
+.writer-body ul,
+.writer-body ol { margin: 0 0 14px; padding-left: 22px; }
+.writer-body blockquote { margin: 16px 0; padding: 10px 16px; border-left: 2px solid #31e3e4; color: #aab8ca; background: rgba(49, 227, 228, .05); }
+.writer-body pre { overflow-x: auto; margin: 16px 0; padding: 14px; border-radius: 9px; background: #0c0f14; font-size: 12px; }
+.writer-body code { color: #9fe8ea; font-family: Consolas, monospace; }
+.writer-body img { display: block; max-width: 100%; height: auto; margin: 16px auto; border: 1px solid rgba(140, 162, 192, .16); border-radius: 10px; }
+.writer-body a { color: #7de8eb; }
+
+.writer-hint {
+    margin: 16px 0 0;
+    color: #7f91aa;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.writer-hint code { color: #9fe8ea; }
+
+@media (max-width: 720px) {
+    .writer-shell { width: calc(100% - 28px); }
+    .writer-grid { grid-template-columns: 1fr; }
+    .writer-field-wide { grid-column: auto; }
+    .writer-body { min-height: 360px; padding: 16px; }
+}
