@@ -27,8 +27,8 @@ body::before {
 .top-nav {
     position: sticky;
     justify-content: flex-start;
-    min-height: 70px;
-    padding: 10px max(24px, calc((100% - 1600px) / 2));
+    min-height: 56px;
+    padding: 0 max(32px, calc((100% - 1240px) / 2));
     border-bottom: 0;
     background: rgba(10, 9, 20, 0.84);
 }
@@ -36,7 +36,7 @@ body::before {
 .top-nav::after {
     position: absolute;
     right: 0;
-    bottom: 16px;
+    bottom: 0;
     left: 0;
     height: 1px;
     content: "";
@@ -48,9 +48,9 @@ body::before {
 .nav-brand {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 11px;
     min-width: 0;
-    padding-bottom: 14px;
+    padding-bottom: 0;
 }
 
 .nav-links {
@@ -84,9 +84,9 @@ body::before {
 }
 
 .nav-mark {
-    width: 26px;
-    height: 26px;
-    flex: 0 0 26px;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
     border: 1px solid rgba(49, 227, 228, 0.75);
     transform: rotate(45deg) scale(0.74);
     box-shadow: 0 0 18px rgba(49, 227, 228, 0.18);
@@ -103,8 +103,9 @@ body::before {
 .nav-brand-copy strong {
     display: inline-block;
     color: #f2f5fb;
-    font-size: clamp(18px, 2vw, 25px);
-    letter-spacing: 0.04em;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
     white-space: nowrap;
     transition: color 0.2s ease;
 }
@@ -114,6 +115,9 @@ body::before {
 
 
 .main-content {
+    width: min(1240px, calc(100% - 64px));
+    max-width: none;
+    margin: 0 auto;
     padding-top: 28px;
 }
 
@@ -455,7 +459,7 @@ body.detail-open .detail-panel {
 
 @media (max-width: 768px) {
     .top-nav {
-        padding-inline: 16px;
+        padding-inline: 32px;
     }
 
     .nav-brand-copy {
@@ -477,8 +481,8 @@ body.detail-open .detail-panel {
 
 @media (max-width: 480px) {
     .top-nav {
-        min-height: 62px;
-        padding-inline: 12px;
+        min-height: 56px;
+        padding-inline: 32px;
     }
 
     .main-content {
@@ -510,18 +514,21 @@ body.detail-open .detail-panel {
     }
 
     .nav-brand-copy strong {
-        font-size: 18px;
+        font-size: 13px;
     }
 }
 
 /* 返回主页图标：青色圆形 + 白色房子 */
 .nav-mark {
-    width: 26px;
-    height: 26px;
-    flex: 0 0 26px;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
     border: 0;
     border-radius: 50%;
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%232c8b93'/%3E%3Crect x='24.5' y='6.5' width='4.5' height='9' rx='.6' fill='%23fff'/%3E%3Cpath d='M20 7.5 4.5 20.5h4.2V34h6.8v-7.6h9V34h6.8V20.5h4.2L20 7.5Z' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat;
     box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
     transform: none;
 }
+
+html { scrollbar-gutter: stable; }
+

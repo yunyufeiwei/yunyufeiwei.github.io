@@ -3,7 +3,7 @@
     const fileName = window.location.pathname.split('/').pop();
 
     if (nav) {
-        nav.innerHTML = '<a class="nav-brand nav-back" href="index.html"><span class="nav-mark" aria-hidden="true"></span><div class="nav-brand-copy"><strong>返回主页</strong></div></a>';
+        nav.innerHTML = '<a class="nav-brand nav-back" href="assets/SubPage/About/index.html"><span class="nav-mark" aria-hidden="true"></span><div class="nav-brand-copy"><strong>返回上一页</strong></div></a>';
         const linkItems = {
             'SceneArtist.html': [{ label: '更多关卡地编 ↗', href: 'https://my.feishu.cn/wiki/RMz3waM1jiYyLvkB24kccMdpnGh?fromScene=spaceOverview' }],
             'TechnicalArtist.html': [
